@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.logS

@@ -1,0 +1,45 @@
+Food_Type,City,Room_Type,Storage_Condition,Temperature_C,Base_Shelf_Life_Hours,Actual_Shelf_Life_Hours,Safety_Status
+Milk,Bangalore,Non-AC,Room Temperature,27,48,36,Caution
+Milk,Bangalore,AC Room,Room Temperature,24,48,48,Safe
+Milk,Bangalore,Kitchen,Room Temperature,30,48,24,Warning
+Milk,Mumbai,Non-AC,Room Temperature,34,48,16,Caution
+Milk,Mumbai,AC Room,Room Temperature,24,48,48,Safe
+Milk,Mumbai,Kitchen,Room Temperature,37,48,10,Warning
+Milk,Delhi,Non-AC,Room Temperature,40,48,6,Unsafe
+Milk,Delhi,AC Room,Room Temperature,24,48,48,Safe
+Milk,Delhi,Kitchen,Room Temperature,43,48,4,Unsafe
+Milk,Ahmedabad,Non-AC,Room Temperature,42,48,4,Unsafe
+Milk,Ahmedabad,AC Room,Room Temperature,24,48,48,Safe
+Milk,Ahmedabad,Kitchen,Room Temperature,45,48,2,Unsafe
+Milk,Any,Any,Refrigerator,4,48,240,Safe
+Chicken,Bangalore,Non-AC,Room Temperature,27,24,18,Caution
+Chicken,Bangalore,AC Room,Room Temperature,24,24,24,Safe
+Chicken,Bangalore,Kitchen,Room Temperature,30,24,12,Warning
+Chicken,Mumbai,Non-AC,Room Temperature,34,24,8,Unsafe
+Chicken,Mumbai,AC Room,Room Temperature,24,24,24,Safe
+Chicken,Mumbai,Kitchen,Room Temperature,37,24,5,Unsafe
+Chicken,Delhi,Non-AC,Room Temperature,40,24,3,Unsafe
+Chicken,Delhi,AC Room,Room Temperature,24,24,24,Safe
+Chicken,Delhi,Kitchen,Room Temperature,43,24,2,Unsafe
+Chicken,Any,Any,Refrigerator,4,24,60,Safe
+Fish,Bangalore,Non-AC,Room Temperature,27,12,9,Warning
+Fish,Bangalore,AC Room,Room Temperature,24,12,12,Caution
+Fish,Mumbai,Non-AC,Room Temperature,34,12,4,Unsafe
+Fish,Mumbai,AC Room,Room Temperature,24,12,12,Caution
+Fish,Delhi,Non-AC,Room Temperature,40,12,1,Unsafe
+Fish,Delhi,AC Room,Room Temperature,24,12,12,Caution
+Fish,Any,Any,Refrigerator,4,12,30,Safe
+Cheese,Bangalore,Non-AC,Room Temperature,27,120,90,Caution
+Cheese,Bangalore,AC Room,Room Temperature,24,120,120,Safe
+Cheese,Mumbai,Non-AC,Room Temperature,34,120,42,Warning
+Cheese,Delhi,Non-AC,Room Temperature,40,120,14,Unsafe
+Cheese,Any,Any,Refrigerator,4,120,300,Safe
+Bread,Bangalore,Non-AC,Room Temperature,27,72,54,Caution
+Bread,Delhi,Non-AC,Room Temperature,40,72,9,Unsafe
+Bread,Any,Any,Refrigerator,4,72,180,Safe
+Eggs,Bangalore,Non-AC,Room Temperature,27,168,126,Caution
+Eggs,Delhi,Non-AC,Room Temperature,40,168,20,Warning
+Eggs,Any,Any,Refrigerator,4,168,420,Safe
+Butter,Bangalore,Non-AC,Room Temperature,27,360,270,Safe
+Butter,Ahmedabad,Non-AC,Room Temperature,42,360,29,Warning
+Butter,Any,Any,Refrigerator,4,360,900,Safe

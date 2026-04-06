@@ -1,0 +1,20 @@
+{
+  "random_forest_r2": 0.31934994925645566,
+  "gradient_boosting_r2": -2.3390101156242995,
+  "ensemble_r2": -0.5804868869811373,
+  "mae": 113.57359202046649,
+  "rmse": 184.76400155723238,
+  "accuracy_percent": -58.04868869811373,
+  "training_samples": 35,
+  "testing_samples": 9,
+  "total_samples": 44,
+  "cv_mean": -5.2726557321778165,
+  "cv_std": 9.548552388289504,
+  "feature_importance": {
+    "Food Type": 0.6074988550005519,
+    "City": 0.020670797553066594,
+    "Room Type": 0.010407198608036688,
+    "Storage Condition": 0.15832173835710803,
+    "Temperature": 0.20310141048123684
+  }
+}
